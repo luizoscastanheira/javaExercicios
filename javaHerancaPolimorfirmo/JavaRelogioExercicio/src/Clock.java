@@ -1,15 +1,7 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
-
 import java.time.OffsetTime;
 //import java.time.ZoneOffset;
 
-/**
- *
- * @author operador
- */
+
 // Como os relogios terão que implementar métodos descritos aqui, vamos fazer
 // nossa classe Clock ser uma classe Abstrata (Abstract)
 public sealed abstract class Clock permits BRLClock, USClock {

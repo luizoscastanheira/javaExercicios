@@ -1,14 +1,6 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package javapetshop;
 
-/**
- *
- * @author thelosc
- * 
- */
 
 // A classe Pet representa nosso Pet que vai tomar banho ou não
 public class Pet {
