@@ -1,4 +1,4 @@
-# javaExercicios
+# Repositório javaExercicios em java
 
 Olá visitante!
 
@@ -6,9 +6,9 @@ Este é um monorepo, um repositorio com diversos projetos focados nos aprendizad
 
 Eu recomento fortemente que você curse a DIO e crie uma base sólida em programação, não queime etapas, vai por mim.
 
-Estes exercicios estào ainda em construção, com cada pasta do repositório com um tema.
+Estes exercicios estão ainda em construção, com cada pasta do repositório com um tema.
 
-Não são grades projetos, são apenas para fixar conceitos e sintaxe.
+Não são grandes projetos, são apenas para fixar conceitos e sintaxe.
 
 São fornecidos como estão e de acordo com a licença do repositório, use por sua conta e risco caso queira reproduzir os mesmos em seu ambiente e não são oferecidos com qualquer garantia ou responsabilidade.
 
